@@ -2,7 +2,7 @@
 Mini-Courier Planner: Intelligent Courier Routing & Packing System
 Course: Design & Analysis of Algorithms (ETCCDA302)
 Institution: K.R. Mangalam University, Gurugram
-Student: Ishan Savarna (Roll No: 2501410052)
+Student: Amarsh Dubey (Roll No: 2501410059)
 Faculty: Dr. Shweta Agarwal
 
 Integrates:
